@@ -1,0 +1,19 @@
+User-agent: Googlebot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: *
+Allow: /
+Disallow: /pre-launch/
+
+# Decide separately before launch whether to allow training crawlers:
+# User-agent: GPTBot
+# User-agent: Google-Extended
+# User-agent: ClaudeBot
+
+Sitemap: https://www.pegahealth.in/sitemap.xml

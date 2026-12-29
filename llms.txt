@@ -1,0 +1,29 @@
+# PEGAhealth
+
+> PEGAhealth (Pre-emptive Group of Anaesthesiologists) is an anaesthesiologist-led healthcare organisation in Ahmedabad, Gujarat, providing anaesthesia services, critical care and pain support, and anaesthesiologist-led home care.
+
+Location: B1401, The Capital, Science City Road, Sola, Ahmedabad, Gujarat [ADD PIN]
+Phone: +91 9099097585
+Email: info@pegahealth.in
+Emergency notice: In an emergency, call 108 or go to the nearest hospital. PEGAhealth home care is not an emergency service.
+
+## Key pages
+- [Home](https://www.pegahealth.in/)
+- [Anaesthesiologist-led home care in Ahmedabad](https://www.pegahealth.in/home-care/)
+- [Nurse at home](https://www.pegahealth.in/home-care/nurse-at-home/)
+- [Care after ICU](https://www.pegahealth.in/home-care/care-after-icu/)
+- [Care after surgery](https://www.pegahealth.in/home-care/care-after-surgery/)
+- [Physiotherapy at home](https://www.pegahealth.in/home-care/physiotherapy-at-home/)
+- [Doctor visit at home](https://www.pegahealth.in/home-care/doctor-visit-at-home/)
+- [Your care team](https://www.pegahealth.in/home-care/your-care-team/)
+- [How home care works](https://www.pegahealth.in/home-care/how-it-works/)
+- [Anaesthesia services for hospitals](https://www.pegahealth.in/anaesthesia-services/)
+- [Critical care and pain](https://www.pegahealth.in/critical-care/)
+- [Pain management](https://www.pegahealth.in/pain-management/)
+- [For hospitals and surgeons](https://www.pegahealth.in/for-hospitals/)
+- [About PEGAhealth](https://www.pegahealth.in/about/)
+- [Clinical leadership (doctor directory)](https://www.pegahealth.in/about/clinical-leadership/)
+- [Fact sheet](https://www.pegahealth.in/about/fact-sheet/)
+- [Questions families ask (FAQ)](https://www.pegahealth.in/questions/)
+- [Learn articles & family discharge checklist](https://www.pegahealth.in/learn/)
+- [Contact & assessment request](https://www.pegahealth.in/contact/)
