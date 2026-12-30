@@ -631,6 +631,7 @@ def build_home_care_subpages():
     pages = [
         {
             "slug": "nurse-at-home",
+            "image": ("nursing-care-tray.jpg", "Minimalist bedside nursing table with folded white towel, matte dark pine ceramic tray, glass water carafe and notebook", "Calm, organised home-nursing routines guided by one written medical plan.", "4x3"),
             "title": "Nurse at Home in Ahmedabad, Doctor-Planned | PEGAhealth",
             "meta": "Trained nurse at home in Ahmedabad for wound care, injections, drips, tubes and daily checks — following a written plan made by our anaesthesia doctor.",
             "h1": "A trained nurse at home, with a doctor's plan",
@@ -679,6 +680,7 @@ def build_home_care_subpages():
         },
         {
             "slug": "care-after-icu",
+            "image": ("stepdown-room-calm.jpg", "Bright peaceful contemporary bedroom alcove prepared for restful post-hospital step-down recovery", "Structured step-down care in a calm home environment — once clinically cleared by our doctor.", "16x10"),
             "title": "Care at Home After ICU in Ahmedabad | PEGAhealth",
             "meta": "Structured step-down care at home after ICU discharge in Ahmedabad. An anaesthesiologist checks safety first, plans monitoring and sets warning signs.",
             "h1": "Out of the ICU. Still in safe hands.",
@@ -726,6 +728,7 @@ def build_home_care_subpages():
         },
         {
             "slug": "care-after-surgery",
+            "image": ("recovery-bedroom.jpg", "Sunlit calm contemporary bedroom prepared for quiet post-surgery recovery", "Restful, monitored recovery after surgery with clear warning signs written down.", "16x10"),
             "title": "Care at Home After Surgery in Ahmedabad | PEGAhealth",
             "meta": "Post-operative care at home in Ahmedabad led by anaesthesiologists: pain control, wound dressing, medicines, walking and early warning-sign checks.",
             "h1": "Safe recovery at home after an operation",
@@ -768,6 +771,7 @@ def build_home_care_subpages():
         },
         {
             "slug": "physiotherapy-at-home",
+            "image": ("physio-mobility-space.jpg", "Sunlit calm modern home corner with rolled dark pine exercise mat and sturdy wooden chair on terrazzo floor", "Uncluttered space for safe, guided mobility and rehabilitation at home.", "4x3"),
             "title": "Physiotherapy at Home in Ahmedabad | PEGAhealth",
             "meta": "Physiotherapy at home in Ahmedabad integrated with your doctor's and nurse's written care plan for mobility, functional recovery and rehabilitation.",
             "h1": "Physiotherapy at home, part of one care plan",
@@ -800,6 +804,7 @@ def build_home_care_subpages():
         },
         {
             "slug": "doctor-visit-at-home",
+            "image": ("home-continuity.jpg", "Bright uncluttered modern Indian living room with clear walking pathway and soft natural daylight", "Planned home medical reviews to adjust the care plan and answer family questions calmly.", "4x3"),
             "title": "Doctor Visit at Home in Ahmedabad | PEGAhealth",
             "meta": "Planned doctor visit at home in Ahmedabad led by anaesthesiologists to check recovery, update the care plan, answer family questions and guide escalation.",
             "h1": "A doctor who comes to your home",
@@ -858,6 +863,10 @@ def build_home_care_subpages():
     </div>
   </div>
 </section>"""
+        img_block = ""
+        if p.get("image"):
+            fn, alt, cap, asp = p["image"]
+            img_block = f'<div class="mb-5">{media_figure(root, fn, alt, cap, aspect=asp)}</div>'
         body = render_page_hero(
             p["eyebrow"], p["h1"], f"<p>{p['answer']}</p>", root,
             crumbs=[("Home", "/"), ("Home care", "/home-care/"), (p["crumb"], canon)],
@@ -870,6 +879,7 @@ def build_home_care_subpages():
       <h2>Planned around clinical need, written down clearly.</h2>
       <p class="lead">An anaesthesiologist is the doctor who keeps you safe and pain-free during an operation, and watches over you until you recover.</p>
     </div>
+    {img_block}
     <div class="spec-list reveal">{inc_rows}</div>
   </div>
 </section>
@@ -1041,6 +1051,9 @@ def build_how_it_works():
           <h3>Before care starts, you receive in writing:</h3>
           <p>The scope of services, named warning signs, when to escalate to hospital (or call 108), and the complete fee schedule.</p>
         </div>
+        <div class="mt-4">
+          {media_figure(root, "care-plan-desk.jpg", "Minimalist flat-lay of dark pine stethoscope and linen notebook on pale stone", "Every placement begins with a doctor's check and one written plan.", aspect="4x3")}
+        </div>
       </div>
       <div class="reveal">
         <ol class="timeline">{tl_html}</ol>
@@ -1189,6 +1202,9 @@ def build_critical_care():
     ) + f"""
 <section class="section surface-white">
   <div class="container">
+    <div class="mb-5">
+      {media_figure(root, "hospital-corridor-calm.jpg", "Symmetrical minimalist modern hospital corridor with sage-white walls and deep pine door frames", "Calm institutional order and coordinated critical care support for partner hospitals.", aspect="16x10")}
+    </div>
     <div class="spec-list reveal">
       <div class="spec-row">
         <span class="spec-icon">{ICONS["stethoscope"]}</span>
@@ -1250,6 +1266,17 @@ def build_pain_management():
     ) + f"""
 <section class="section surface-white">
   <div class="container">
+    <div class="split-2 mb-5" style="align-items:center;">
+      <div class="reveal">
+        <p class="eyebrow" data-type="track">Calm, assessment-led relief</p>
+        <h2 data-type="mask">Addressing pain thoughtfully before and after recovery.</h2>
+        <div class="short-rule"></div>
+        <p class="lead">Whether preparing for joint surgery or reviewing persistent discomfort, pain relief is planned carefully around safety and daily function.</p>
+      </div>
+      <div>
+        {media_figure(root, "pain-calm-sanctuary.jpg", "Quiet minimalist consultation room nook with matte dark pine armchair and soft daylight", "Unhurried pain assessment in a calm clinical setting.", aspect="4x3")}
+      </div>
+    </div>
     <div class="grid-3">
       <div class="card card-tinted reveal"><span class="card-icon">{ICONS["bed"]}</span><h3>Perioperative pain relief</h3><p class="card-body">Comfort planning started before surgery so pain is controlled smoothly in recovery and after going home.</p></div>
       <div class="card card-tinted reveal"><span class="card-icon">{ICONS["target"]}</span><h3>Ultrasound-guided nerve blocks</h3><p class="card-body">Targeted regional numbing techniques to reduce pain in a specific limb or area with fewer heavy sedating medicines.</p></div>
@@ -1295,6 +1322,9 @@ def build_for_hospitals():
     ) + f"""
 <section class="section surface-white">
   <div class="container">
+    <div class="mb-5">
+      {media_figure(root, "hospital-corridor-calm.jpg", "Minimalist daylight-lit modern hospital corridor with pine architectural trim", "Structured anaesthesia partnerships aligned to hospital rosters and perioperative pathways.", aspect="16x10")}
+    </div>
     <div class="grid-3">
       <div class="card card-tinted reveal">
         <span class="card-eyebrow">Engagement model 01</span>
@@ -1662,9 +1692,12 @@ def build_learn():
           <span class="card-eyebrow">Featured printable resource</span>
           <h2 class="mt-1">Bringing someone home after surgery: a family checklist</h2>
           <p class="mt-2">Tick off discharge documents, medicines, home safety, equipment and warning signs before leaving hospital. Saves your progress in your browser and prints cleanly.</p>
+          <div class="mt-3">
+            <a class="btn btn-primary" href="{root}learn/after-surgery-family-checklist/">Open printable checklist &#8594;</a>
+          </div>
         </div>
-        <div style="justify-self:start;">
-          <a class="btn btn-primary" href="{root}learn/after-surgery-family-checklist/">Open printable checklist &#8594;</a>
+        <div>
+          {media_figure(root, "care-plan-desk.jpg", "Overhead still life of dark pine stethoscope and linen notebook", "Prepare medicines, papers and warning signs before discharge day.", aspect="4x3")}
         </div>
       </div>
     </div>
