@@ -1461,7 +1461,7 @@ def build_about_pages():
 
     <div class="card mt-5 reveal">
       <h3>Entity &amp; registration details</h3>
-      <p class="card-body">Legal entity name: {tok("ADD registered entity name")} &middot; Clinical establishment registration: {tok("ADD registration details")} &middot; Founded: {tok("ADD year")} &middot; Address: {escape(ADDRESS_SHORT)} {tok("ADD PIN")}</p>
+      <p class="card-body">Legal entity name: {tok("ADD registered entity name")} &middot; Clinical establishment registration: {tok("ADD registration details")} &middot; Founded: {tok("ADD year")} &middot; Address: {escape(ADDRESS_SHORT)} &ndash; 380060</p>
       <div class="btn-group mt-2">
         <a class="btn btn-secondary btn-sm" href="{root}about/clinical-leadership/">Clinical leadership</a>
         <a class="btn btn-secondary btn-sm" href="{root}about/fact-sheet/">Organisation fact sheet</a>
@@ -1576,7 +1576,7 @@ def build_about_pages():
           <tr><td>Founder</td><td>Dr. Mrugesh Prajapati, MD Anaesthesiology, Pain Physician, Reg. No. {tok("ADD")}</td></tr>
           <tr><td>Core services</td><td>Anaesthesia solutions for hospitals; critical care &amp; pain support; anaesthesiologist-led home care</td></tr>
           <tr><td>Home care services</td><td>Nurse at home, care after ICU, care after surgery, physiotherapy at home, doctor visit at home</td></tr>
-          <tr><td>Location</td><td>{escape(ADDRESS_SHORT)} {tok("ADD PIN")}</td></tr>
+          <tr><td>Location</td><td>{escape(ADDRESS_SHORT)} &ndash; 380060</td></tr>
           <tr><td>Service areas</td><td>Ahmedabad &amp; Gujarat {tok("confirm exact locality list")}</td></tr>
           <tr><td>Phone</td><td><a class="prose-link" href="{PHONE_HREF}">{PHONE_DISPLAY}</a></td></tr>
           <tr><td>Email</td><td><a class="prose-link" href="mailto:{EMAIL}">{EMAIL}</a></td></tr>
@@ -1993,7 +1993,7 @@ def build_contact():
           </div>
           <div class="spec-row" style="grid-template-columns:36px 1fr; padding:18px 0;">
             <span class="spec-icon">{ICONS["map-pin"]}</span>
-            <div><span class="card-eyebrow">Visit</span><span class="spec-title" style="display:block; margin-top:2px;">{escape(ADDRESS_SHORT)} {tok("ADD PIN")}</span></div>
+            <div><span class="card-eyebrow">Visit</span><span class="spec-title" style="display:block; margin-top:2px;">{escape(ADDRESS_SHORT)} &ndash; 380060</span></div>
           </div>
           <div class="spec-row" style="grid-template-columns:36px 1fr; padding:18px 0;">
             <span class="spec-icon">{ICONS["clock"]}</span>
@@ -2185,7 +2185,7 @@ def build_pre_launch():
         ("Identity & legal", "Legal entity name, founding year & clinical establishment registration", "/about/, /about/fact-sheet/", "ADD"),
         ("Doctor disclosure", "Dr. Mrugesh Prajapati GMC/NMR Reg. No., university, year, status & memberships", "Every review line, footer, /about/clinical-leadership/", "ADD"),
         ("Doctor photo rule", "Confirm with healthcare lawyer whether plain ID-style portrait is permitted (NMC cl. 9.2)", "/about/clinical-leadership/", "Legal review"),
-        ("Location & NAP", "6-digit PIN code, exact office hours, lat/lng coordinates & Google Maps embed", "Footer, /contact/, JSON-LD", "ADD"),
+        ("Location & NAP", "PIN code (380060) added. Confirm exact office hours, lat/lng coordinates & Google Maps embed", "Footer, /contact/, JSON-LD", "ADD"),
         ("Service confirmations", "Confirm: Elderly/bedridden care page, 24-hour nursing shifts, equipment list, chronic pain procedures", "/home-care/, /questions/, /pain-management/", "Confirm"),
         ("Localities", "Confirm exact areas served around Sola/Ahmedabad & Gandhinagar before building locality pages", "/home-care/, /questions/", "Confirm"),
         ("Pricing & timing", "Add starting prices & typical hours from check-up to start (if fixed)", "/home-care/, /questions/", "ADD"),
@@ -2270,7 +2270,7 @@ Sitemap: {BASE_URL}/sitemap.xml
 
 > {CANONICAL_DESC}
 
-Location: {ADDRESS_SHORT} [ADD PIN]
+Location: {ADDRESS_SHORT} - 380060
 Phone: {PHONE_DISPLAY}
 Email: {EMAIL}
 Emergency notice: In an emergency, call 108 or go to the nearest hospital. PEGAhealth home care is not an emergency service.

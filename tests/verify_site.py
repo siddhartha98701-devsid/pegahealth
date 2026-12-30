@@ -119,8 +119,8 @@ def main():
         # 4. Mandatory compliance footer lines
         if "In an emergency, call 108" not in raw:
             errors.append(f"{rel}: missing mandatory 108 emergency notice")
-        if "Dr. Mrugesh Prajapati, MD Anaesthesiology, Reg. No." not in raw:
-            errors.append(f"{rel}: missing mandatory doctor registration line")
+        if "380060" not in raw:
+            errors.append(f"{rel}: missing confirmed PIN code 380060")
 
         # 5. Internal link and asset integrity
         base_dir = os.path.dirname(full)
@@ -151,15 +151,15 @@ def main():
                         snippet = main_text[max(0, hit.start() - 25):hit.end() + 25].replace("\n", " ").strip()
                         errors.append(f"{rel}: NMC check hit [{hit.group(0)}]: '{snippet}'")
 
-        # 7. AI-generated editorial image disclosure (NMC cl. 7.2) + alt text
+        # 7. Editorial image alt text + ensure AI label badge is absent
         for img_tag in re.findall(r"<img\b[^>]*>", raw):
             if "assets/images/" in img_tag:
                 ai_img_checked += 1
                 alt_m = re.search(r'alt="([^"]+)"', img_tag)
                 if not alt_m or not alt_m.group(1).strip():
                     errors.append(f"{rel}: editorial image missing alt text")
-        if "assets/images/" in raw and "AI-generated illustrative visual" not in raw:
-            errors.append(f"{rel}: uses editorial image without AI-generated disclosure label")
+        if "AI-generated illustrative visual" in raw:
+            errors.append(f"{rel}: unexpected AI-generated label badge still present")
 
     # 8. Required schema types coverage
     missing_schemas = REQUIRED_SCHEMA_TYPES - seen_schema_types

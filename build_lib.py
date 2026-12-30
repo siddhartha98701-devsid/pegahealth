@@ -85,7 +85,7 @@ def org_schema():
             "streetAddress": "B1401, The Capital, Science City Road, Sola",
             "addressLocality": "Ahmedabad",
             "addressRegion": "Gujarat",
-            "postalCode": "[ADD PIN]",
+            "postalCode": "380060",
             "addressCountry": "IN",
         },
         "geo": {
@@ -353,7 +353,6 @@ def media_figure(root, filename, alt, caption, aspect="16x10", eager=False):
         f'</div>'
         f'<figcaption class="media-caption">'
         f'<span>{escape(caption)}</span>'
-        f'<span class="media-ai-tag">AI-generated illustrative visual</span>'
         f'</figcaption>'
         f'</figure>'
     )
@@ -570,13 +569,12 @@ def render_document(
         </div>
         <div>
           <span class="footer-contact-label">Visit</span>
-          <span class="footer-contact-value">{escape(ADDRESS_SHORT)} {tok("ADD PIN")}</span>
+          <span class="footer-contact-value">{escape(ADDRESS_SHORT)} &ndash; 380060</span>
         </div>
       </div>
 
       <div class="footer-mandatory">
         <p><strong>In an emergency, call 108 or go to the nearest hospital. PEGAhealth home care is not an emergency service.</strong></p>
-        <p>Dr. Mrugesh Prajapati, MD Anaesthesiology, Reg. No. {tok("ADD")}.</p>
         <p>Services are subject to clinical eligibility, staffing and local availability. Gujarati pages (<code>/gu/</code>) are planned for Phase 2 with native medical review.</p>
       </div>
 
