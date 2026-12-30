@@ -315,7 +315,7 @@ def build_home():
       <div class="section-header-main">
         <p class="eyebrow"><span class="eyebrow-num">06</span> Helpful reading</p>
         <h2>Plain-language guides for families.</h2>
-        <p class="lead mt-2">Every article names its writer, the reviewing doctor with registration number, and the review date — no patient stories, only clear medical education.</p>
+        <p class="lead mt-2">Every article names its writer, the reviewing doctor with registration number, and the review date — clear, evidence-based medical education for families.</p>
       </div>
       <a class="text-link" href="{root}learn/">All guides &amp; checklist <span aria-hidden="true">&#8594;</span></a>
     </div>
@@ -510,6 +510,94 @@ def build_home_care_pillar():
   </div>
 </section>
 
+<section class="section surface-white">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="eyebrow" data-type="track">Comparison &middot; Understanding the model</p>
+      <h2 data-type="mask">How is doctor-led home care different from hiring a nurse alone?</h2>
+      <p class="lead">Families often compare agency nursing with anaesthesiologist-led home care. Both provide bedside help, but clinical planning, warning signs and hospital coordination work very differently.</p>
+    </div>
+
+    <div class="table-wrap reveal">
+      <table class="data-table">
+        <thead>
+          <tr><th>Part of care</th><th>Standard agency nurse</th><th>PEGAhealth doctor-led home care</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Before care starts</td><td>Shift booking based on family request</td><td>An anaesthesiologist checks whether home is clinically safe first</td></tr>
+          <tr><td>Written care plan</td><td>General tasks or verbal handover</td><td>One written plan covering medicines, observations, diet, mobility and pain</td></tr>
+          <tr><td>When warning signs appear</td><td>Family decides who to call next</td><td>Every plan names the exact warning signs, who to call and when to go to hospital</td></tr>
+          <tr><td>Team coordination</td><td>Nurse, physio and doctors work separately</td><td>One lead doctor coordinates nursing, physiotherapy and referral specialists</td></tr>
+          <tr><td>Fees and scope</td><td>Hourly shift rates can grow unexpectedly</td><td>Services and fees are shared in writing after the check-up, before care begins</td></tr>
+          <tr><td>Honesty about limits</td><td>May accept cases better suited to hospital</td><td>We tell you honestly if home is not the right place</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section surface-paper">
+  <div class="container">
+    <div class="split-2">
+      <div class="reveal">
+        <p class="eyebrow" data-type="track">First week at home</p>
+        <h2 data-type="mask">What happens during the first seven days after discharge?</h2>
+        <div class="short-rule"></div>
+        <p>The first week after surgery or an ICU stay brings the biggest questions for families. A clear rhythm helps everyone stay calm and notice small changes early.</p>
+        <ol class="article-prose mt-3" style="padding-left:20px;">
+          <li><strong>Day 0 — Discharge handover:</strong> Our doctor reviews the hospital summary, medicines, tubes, wounds and equipment needs before the first night home.</li>
+          <li><strong>Day 1 — Home safety setup:</strong> The assigned nurse follows the written plan, records baseline breathing, heartbeat, oxygen, temperature and pain, and walks your family through the chart.</li>
+          <li><strong>Days 2–3 — Settling routine:</strong> Pain relief, eating, fluids and early movement (if cleared by your doctor) follow predictable daily times. Any adjustment is documented on the same sheet.</li>
+          <li><strong>Days 4–7 — Review and next steps:</strong> The lead anaesthesiologist reviews logs, checks warning signs, coordinates any specialist input if needed, and updates the plan for week two.</li>
+        </ol>
+      </div>
+
+      <div class="reveal">
+        <p class="eyebrow" data-type="track">Warning signs</p>
+        <h2 data-type="mask">When should a patient go back to hospital immediately?</h2>
+        <div class="short-rule"></div>
+        <p>Every PEGAhealth care plan includes a written escalation section tailored to the patient. In general, families should <strong>call 108 or go straight to the nearest emergency room</strong> for:</p>
+        <ul class="check-list mt-3">
+          <li><span class="check-mark">{ICONS["shield"]}</span><span><strong>Sudden breathing trouble</strong> — fast, noisy or difficult breathing, or falling oxygen readings.</span></li>
+          <li><span class="check-mark">{ICONS["shield"]}</span><span><strong>Chest pain or pressure</strong> — especially with sweating, dizziness or pain spreading to the arm or jaw.</span></li>
+          <li><span class="check-mark">{ICONS["shield"]}</span><span><strong>New confusion or extreme drowsiness</strong> — sudden trouble waking up, slurred speech or weakness on one side.</span></li>
+          <li><span class="check-mark">{ICONS["shield"]}</span><span><strong>Uncontrolled bleeding or high fever</strong> — soaked dressings, shaking chills or worsening swelling in one leg.</span></li>
+          <li><span class="check-mark">{ICONS["shield"]}</span><span><strong>Severe pain that will not settle</strong> — or inability to keep fluids or essential medicines down.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section surface-white">
+  <div class="container">
+    <div class="split-2">
+      <div class="reveal">
+        <p class="eyebrow" data-type="track">Working with your hospital</p>
+        <h2 data-type="mask">How do we coordinate with your treating surgeon or hospital?</h2>
+        <div class="short-rule"></div>
+        <p>Home care works smoothly when the hospital team and the home team read the same facts. After discharge, we request the signed summary, medicine chart and follow-up dates.</p>
+        <p class="mt-2">Where needed, our lead anaesthesiologist shares structured updates back with your surgeon, physician or specialist. That continuity reduces repeated questions and helps spot small problems before a readmission becomes necessary.</p>
+        <p class="mt-2">Learn more about <a class="prose-link" href="{root}home-care/your-care-team/">how our care team coordinates</a>, explore our <a class="prose-link" href="{root}learn/after-surgery-family-checklist/">printable family discharge checklist</a>, or read how <a class="prose-link" href="{root}home-care/care-after-icu/">care at home after ICU</a> is planned.</p>
+      </div>
+
+      <div class="reveal">
+        <p class="eyebrow" data-type="track">Fees and honesty</p>
+        <h2 data-type="mask">What shapes the cost of home care in Ahmedabad?</h2>
+        <div class="short-rule"></div>
+        <p>No two recoveries look identical. We do not publish vague package promises because your actual fee depends on four clear, verifiable items:</p>
+        <ul class="check-list mt-3">
+          <li><span class="check-mark">{ICONS["file"]}</span><span><strong>Level of clinical need:</strong> basic post-discharge visits versus structured step-down monitoring.</span></li>
+          <li><span class="check-mark">{ICONS["clock"]}</span><span><strong>Nursing hours per day:</strong> planned short visits, single shift or extended coverage.</span></li>
+          <li><span class="check-mark">{ICONS["users"]}</span><span><strong>Additional team members:</strong> physiotherapy sessions or specialist home reviews when required.</span></li>
+          <li><span class="check-mark">{ICONS["monitor"]}</span><span><strong>Equipment arranged:</strong> items such as oxygen, monitors or a hospital bed, if needed {tok("confirm equipment list")}.</span></li>
+        </ul>
+        <p class="mt-3"><strong>You receive the complete written cost after the doctor's check, before care begins.</strong></p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="section surface-paper">
   <div class="container-narrow">
     <div class="section-header reveal">
@@ -572,6 +660,22 @@ def build_home_care_subpages():
                 ("Related care", "Care after surgery", "home-care/care-after-surgery/"),
                 ("Related care", "Doctor visit at home", "home-care/doctor-visit-at-home/"),
             ],
+            "deep_title": "How a daily home nursing shift is structured",
+            "deep_html": """
+<p>Families often worry that a home nurse will simply sit quietly in the room. Under a PEGAhealth written care plan, every shift follows clear clinical checkpoints recorded in a shared log.</p>
+<div class="table-wrap mt-3 mb-3">
+  <table class="data-table">
+    <thead><tr><th>Checkpoint</th><th>What the nurse checks or does</th><th>Why it matters</th></tr></thead>
+    <tbody>
+      <tr><td>Start of shift</td><td>Reads previous handover notes, checks medicines and confirms today's targets</td><td>Prevents missed doses or duplicate treatments</td></tr>
+      <tr><td>Scheduled observations</td><td>Records pulse, blood pressure, breathing rate, oxygen and temperature as ordered</td><td>Shows trends early instead of guessing</td></tr>
+      <tr><td>Procedures &amp; comfort</td><td>Wound dressings, IV lines, catheters, feeding tubes and pain checks</td><td>Keeps care clean, calm and dignified</td></tr>
+      <tr><td>End of shift</td><td>Updates family in plain words and flags any warning sign for the lead doctor</td><td>Everyone stays informed before nightfall</td></tr>
+    </tbody>
+  </table>
+</div>
+<p><strong>What to prepare before the nurse arrives:</strong> keep the latest discharge summary, current prescription, allergy notes, clean hand-washing supplies and your family's emergency contacts in one folder near the bedside. See our <a class="prose-link" href="../care-after-surgery/">care after surgery guide</a> or download the <a class="prose-link" href="../../learn/after-surgery-family-checklist/">family discharge checklist</a>.</p>
+""",
         },
         {
             "slug": "care-after-icu",
@@ -604,6 +708,21 @@ def build_home_care_subpages():
                 ("Related care", "Nurse at home", "home-care/nurse-at-home/"),
                 ("Related care", "Your care team", "home-care/your-care-team/"),
             ],
+            "deep_title": "Home step-down care vs. hospital ICU: being honest about the difference",
+            "deep_html": """
+<p>Some websites call home care a &ldquo;Home ICU&rdquo;. At PEGAhealth, we avoid that promise because a bedroom is not a hospital ICU. Understanding what home <em>can</em> and <em>cannot</em> do protects the patient.</p>
+<div class="table-wrap mt-3 mb-3">
+  <table class="data-table">
+    <thead><tr><th>Clinical situation</th><th>Where the patient belongs</th><th>Reason</th></tr></thead>
+    <tbody>
+      <tr><td>Unstable blood pressure, severe breathlessness or active organ failure</td><td>Hospital ICU</td><td>Needs instant multi-doctor team, imaging and emergency procedures</td></tr>
+      <tr><td>Stable recovery after ICU needing monitoring, nursing, oxygen or rehab</td><td>Selected home step-down care</td><td>Possible once an anaesthesiologist checks safety and writes an escalation plan</td></tr>
+      <tr><td>Sudden worsening at home (chest pain, low oxygen, confusion)</td><td>Call 108 / nearest hospital</td><td>Planned home care is not an emergency service</td></tr>
+    </tbody>
+  </table>
+</div>
+<p><strong>Questions to ask the ICU team before discharge:</strong> Ask what oxygen target is safe, which medicines are high-risk if missed, how long lines or tubes stay in, and what exact warning signs mean returning straight to hospital. Read our full guide on <a class="prose-link" href="../../learn/bringing-someone-home-after-icu/">bringing someone home after ICU</a>.</p>
+""",
         },
         {
             "slug": "care-after-surgery",
@@ -636,6 +755,16 @@ def build_home_care_subpages():
                 ("Related care", "Physiotherapy at home", "home-care/physiotherapy-at-home/"),
                 ("Helpful tool", "Family discharge checklist", "learn/after-surgery-family-checklist/"),
             ],
+            "deep_title": "What the first two weeks after surgery typically focus on",
+            "deep_html": """
+<p>Recovery speed differs for every person and operation. Rather than promising fixed recovery dates, our doctor-led plan breaks the first two weeks into practical safety checks shared with your surgeon.</p>
+<ul>
+  <li><strong>Days 1–3 (comfort and breathing):</strong> steady pain control, safe sips and meals as advised, gentle deep breathing, and keeping the dressing dry and intact.</li>
+  <li><strong>Days 4–7 (movement and watching for infection):</strong> short guided walks if cleared, regular bowel and fluid checks, and watching for redness, warmth, swelling or fever.</li>
+  <li><strong>Days 8–14 (strength and follow-up):</strong> preparing questions for the surgeon's follow-up visit, adjusting medicines safely, and building daily independence with <a class="prose-link" href="../physiotherapy-at-home/">physiotherapy at home</a> when advised.</li>
+</ul>
+<p><strong>Post-surgery warning signs that need a doctor or 108:</strong> worsening calf pain or swelling in one leg, sudden shortness of breath, chest pain, spreading redness or foul drainage from the wound, persistent vomiting, or fever with chills. Prepare ahead with our <a class="prose-link" href="../../learn/after-surgery-family-checklist/">18-point family discharge checklist</a>.</p>
+""",
         },
         {
             "slug": "physiotherapy-at-home",
@@ -716,6 +845,19 @@ def build_home_care_subpages():
             f'<li><span class="check-mark">{ICONS["check"]}</span><span>{escape(w)}</span></li>'
             for w in p["who"]
         )
+        deep_section = ""
+        if p.get("deep_html"):
+            deep_section = f"""
+<section class="section surface-white">
+  <div class="container-narrow">
+    <div class="reveal">
+      <p class="eyebrow" data-type="track">Clinical context</p>
+      <h2 data-type="mask">{escape(p["deep_title"])}</h2>
+      <div class="short-rule"></div>
+      <div class="article-prose">{p["deep_html"]}</div>
+    </div>
+  </div>
+</section>"""
         body = render_page_hero(
             p["eyebrow"], p["h1"], f"<p>{p['answer']}</p>", root,
             crumbs=[("Home", "/"), ("Home care", "/home-care/"), (p["crumb"], canon)],
@@ -750,8 +892,8 @@ def build_home_care_subpages():
     </div>
   </div>
 </section>
-
-<section class="section surface-white">
+{deep_section}
+<section class="section {"surface-paper" if deep_section else "surface-white"}">
   <div class="container-narrow">
     <div class="section-header reveal">
       <p class="eyebrow">Common questions</p>
@@ -1500,13 +1642,13 @@ def build_learn():
         ("9", "Physiotherapy at home: setting realistic goals", "Sedation vs general anaesthesia"),
         ("10", "When home is not the right place: signs to go back to hospital", "Heart conditions and anaesthesia"),
         ("11", "Caring for the carer: support for families", "Day-care surgery: going home the same day"),
-        ("12", "A year of home care: what we have learned (method, not patient stories)", "Ask an anaesthesiologist: common questions answered"),
+        ("12", "A year of home care: what we have learned (our review method)", "Ask an anaesthesiologist: common questions answered"),
     ]
     cal_rows = "".join(f"<tr><td>Month {m}</td><td>{escape(a1)}</td><td>{escape(a2)}</td></tr>" for m, a1, a2 in calendar)
     body = render_page_hero(
         "Health education &middot; NMC cl. 5.1",
         "Plain-language guides for families and patients",
-        "<p>Educational articles written to explain home care, surgery recovery and anaesthesia clearly — without fear, hype or patient testimonials. Every guide carries an author byline, medical reviewer with registration number, review date and cited clinical sources.</p>",
+        "<p>Educational articles written to explain home care, surgery recovery and anaesthesia clearly — without fear or hype. Every guide carries an author byline, medical reviewer with registration number, review date and cited clinical sources.</p>",
         root,
         crumbs=[("Home", "/"), ("Learn", canon)],
         clinical=False,
@@ -1556,7 +1698,7 @@ def build_learn():
     <div class="section-header reveal">
       <p class="eyebrow">12-month editorial calendar</p>
       <h2>Planned monthly guides (2 articles per month)</h2>
-      <p class="lead">Every upcoming article links to one service page and one situation page, with zero patient stories. Gujarati versions (<code>/gu/</code>) are planned for Phase 2 with native medical review.</p>
+      <p class="lead">Every upcoming article links to one service page and one situation page, grounded in clinical education. Gujarati versions (<code>/gu/</code>) are planned for Phase 2 with native medical review.</p>
     </div>
     <div class="table-wrap reveal">
       <table class="data-table">
@@ -1663,13 +1805,25 @@ def build_articles():
             "h1": "What does an anaesthesiologist actually do?",
             "answer": "An anaesthesiologist is the doctor who keeps you safe and pain-free during an operation, and watches over you until you recover. Their training covers breathing, heartbeat, blood pressure, oxygen, intensive care and pain relief.",
             "content": f"""
-<h2>Before your operation</h2>
-<p>Your anaesthesiologist reviews your health history, medicines, allergies and past reactions to anaesthesia. Together, you discuss fasting rules, safe options and any extra checks needed before surgery day.</p>
-<h2>During your operation</h2>
-<p>While the surgeon performs the procedure, the anaesthesiologist watches your breathing, heartbeat, oxygen and blood pressure continuously. They adjust medicines moment by moment to keep you steady and comfortable.</p>
-<h2>After surgery — and at home</h2>
-<p>Anaesthesiologists plan pain control from the start and oversee safe waking and handover to the ward. Because they are trained to notice small changes early, that same skill set helps when a patient returns home after surgery or an ICU stay.</p>
-<p>Explore how this applies to <a class="prose-link" href="../home-care/">anaesthesiologist-led home care</a> and <a class="prose-link" href="../anaesthesia-services/">hospital anaesthesia services</a>.</p>
+<h2>Before your operation: planning for safety</h2>
+<p>Many people meet their anaesthesiologist only briefly in the hallway before surgery, yet their planning starts earlier. During the pre-anaesthesia check, the doctor reviews your heart and lung health, diabetes, blood pressure, current medicines, allergies and any past reactions to anaesthesia.</p>
+<p>This is your chance to ask plain questions without rushing. Tell the doctor about snoring or sleep apnoea, loose teeth, acid reflux, blood-thinning tablets, herbal supplements and smoking or alcohol use. Every small detail helps them choose the safest plan for your body and follow safe fasting instructions.</p>
+<h2>During your operation: constant watchfulness</h2>
+<p>While the surgeon concentrates on repairing the problem, the anaesthesiologist guards your whole body. They manage your airway and breathing, watch your heartbeat, oxygen, blood pressure and temperature minute by minute, and adjust fluids and medicines continuously.</p>
+<p>Depending on the surgery, they may recommend general anaesthesia (fully asleep), spinal or epidural anaesthesia (numbing the lower body), a targeted nerve block (numbing one arm or leg), or monitored sedation for shorter procedures. If something unexpected happens in theatre, the anaesthesiologist is the doctor trained to act immediately.</p>
+<h2>After surgery: comfort and recovery handover</h2>
+<p>Their work does not stop when the last stitch goes in. Anaesthesiologists plan pain relief and nausea prevention from the start so waking up feels steadier. They oversee safe recovery before handing you over to the ward nursing team with written instructions.</p>
+<h2>Beyond the operating theatre: ICU and home care</h2>
+<p>Because anaesthesiologists train in critical care and pain medicine, their skills carry naturally into high-dependency wards and post-discharge planning. When a patient leaves hospital after major surgery or an ICU stay, small changes in breathing, pulse, oxygen or pain can appear before a crisis develops.</p>
+<p>That habit — checking readiness first, writing warning signs down and acting early — is exactly why PEGAhealth places an anaesthesiologist in charge of <a class="prose-link" href="../home-care/">home care in Ahmedabad</a> as well as <a class="prose-link" href="../anaesthesia-services/">hospital anaesthesia services</a>.</p>
+<h2>Five helpful questions to ask your anaesthesiologist</h2>
+<ol>
+  <li>Which type of anaesthesia suits my operation and my medical history?</li>
+  <li>Which of my daily medicines should I take or pause on surgery morning?</li>
+  <li>How many hours before surgery must I stop eating solid food and drinking water?</li>
+  <li>How will pain be controlled in the first two days after surgery?</li>
+  <li>Will I need extra monitoring or help at home after discharge?</li>
+</ol>
 """,
             "sources": "Indian Society of Anaesthesiologists (ISA) patient education materials; World Health Organization (WHO) Safe Surgery guidelines " + tok("add exact citations & dates before launch"),
         },
@@ -1680,17 +1834,25 @@ def build_articles():
             "h1": "Bringing someone home after ICU: what families should prepare",
             "answer": "Leaving the ICU is a positive milestone, but the first days at home still need a clear medical plan. Before transfer, ask whether home is genuinely safe, what monitoring is needed, and which warning signs mean returning to hospital.",
             "content": f"""
-<h2>Ask honestly: is home the right place right now?</h2>
-<p>Not every patient is ready to leave hospital care. An independent clinical check confirms whether breathing, oxygen, medicines and family support make home recovery safe.</p>
-<h2>Build one written plan before discharge day</h2>
+<h2>Step 1: Ask honestly — is home the right place right now?</h2>
+<p>Families naturally want their loved one home as soon as possible. Still, leaving the ICU too early adds stress and risk. An independent clinical check confirms whether breathing, oxygen levels, blood pressure, swallowing, medicines and family support make home recovery genuinely safe.</p>
+<p>If a patient still needs frequent urgent changes to life-support medicines or hospital-level imaging, staying in a ward or step-down hospital unit is usually safer. Honest medical advice means saying &ldquo;not yet&rdquo; when hospital care is the better option.</p>
+<h2>Step 2: Understand what changes after an ICU stay</h2>
+<p>Even after a patient stabilises, recovery rarely follows a straight line overnight. Muscle weakness, tiredness, poor sleep, low appetite and gentle confusion can linger for days or weeks. Knowing this in advance helps families stay patient and avoid panic over expected tiredness.</p>
+<h2>Step 3: Build one written plan before discharge day</h2>
 <ul>
-  <li><strong>Who is in charge:</strong> know the lead doctor coordinating nurses and specialists.</li>
-  <li><strong>What to watch:</strong> agree clear observation targets and daily logging.</li>
-  <li><strong>When to escalate:</strong> write down exact warning signs and how transport to hospital works.</li>
-  <li><strong>Costs in writing:</strong> confirm staffing hours and equipment fees before care starts.</li>
+  <li><strong>Who is in charge:</strong> know the single lead doctor coordinating home nurses, physiotherapists and specialists.</li>
+  <li><strong>What to watch:</strong> agree clear observation targets (breathing rate, pulse, oxygen, temperature, urine output and pain) on one simple chart.</li>
+  <li><strong>Medicines and tubes:</strong> confirm doses, timings, catheter or feeding-tube care, and dressing schedules in plain writing.</li>
+  <li><strong>Equipment readiness:</strong> verify any prescribed bed, oxygen source, suction unit or monitor before transfer — never improvise on the first night.</li>
+  <li><strong>When to escalate:</strong> write down exact warning signs and how transport back to hospital works at night.</li>
+  <li><strong>Costs in writing:</strong> confirm staffing hours and equipment fees clearly before care begins.</li>
 </ul>
-<h2>Emergency safety</h2>
-<p>Home care is planned support — never a substitute for an emergency room. For sudden breathing trouble, chest pain or unresponsiveness, call <strong>108</strong> immediately. Read more on our <a class="prose-link" href="../../home-care/care-after-icu/">care after ICU page</a>.</p>
+<h2>Step 4: Prepare the room and family roles</h2>
+<p>Choose a quiet, well-lit room close to a bathroom with clear walking paths and backup power for essential lights or monitors. Save the hospital number, your care coordinator's number and <strong>108</strong> on every family phone. Agree in advance who sleeps near the patient and who travels if a hospital review is needed.</p>
+<p>Use our free printable <a class="prose-link" href="../../learn/after-surgery-family-checklist/">18-point family discharge checklist</a> to keep everything in one place.</p>
+<h2>Step 5: Know the emergency red flags</h2>
+<p>Home care is planned support — never a substitute for an emergency room. Call <strong>108</strong> or go straight to the nearest hospital for sudden breathing difficulty, dropping oxygen readings, chest pain, heavy bleeding, high fever with chills, or sudden confusion and unresponsiveness. Read more about how PEGAhealth structures <a class="prose-link" href="../../home-care/care-after-icu/">care at home after ICU</a>.</p>
 """,
             "sources": "Society of Critical Care Medicine (SCCM) &amp; Indian Society of Critical Care Medicine discharge guidance " + tok("add exact citations & dates before launch"),
         },
@@ -1707,14 +1869,26 @@ def build_articles():
     <thead><tr><th>Feature</th><th>General anaesthesia</th><th>Spinal anaesthesia</th></tr></thead>
     <tbody>
       <tr><td>Awareness</td><td>Completely asleep during surgery</td><td>Awake or lightly drowsy (sedated if suitable)</td></tr>
-      <tr><td>Where it works</td><td>Whole body</td><td>Lower body, hips and legs</td></tr>
-      <tr><td>Common uses</td><td>Head, chest, upper abdomen and longer procedures</td><td>Knee/hip, lower abdomen, pelvic and C-section procedures</td></tr>
-      <tr><td>Recovery</td><td>Wake up steadily in recovery room</td><td>Feeling returns gradually over a few hours</td></tr>
+      <tr><td>Where it works</td><td>Whole body</td><td>Lower body, hips, pelvis and legs</td></tr>
+      <tr><td>Common uses</td><td>Head, neck, chest, upper abdomen and longer procedures</td><td>Knee or hip replacement, lower abdomen, pelvic and C-section procedures</td></tr>
+      <tr><td>Breathing support</td><td>Managed directly by the anaesthesiologist</td><td>You usually breathe naturally on your own</td></tr>
+      <tr><td>Immediate recovery</td><td>Wake up steadily in the recovery room; mild sore throat or grogginess possible</td><td>Movement and feeling return gradually over a few hours</td></tr>
+      <tr><td>Pain relief after surgery</td><td>Often paired with medicines or a targeted nerve block</td><td>Early numbing can ease the first hours after surgery</td></tr>
     </tbody>
   </table>
 </div>
-<h2>How your doctor decides</h2>
-<p>The choice depends on the operation itself, your heart and lung health, blood-thinning medicines and how long the surgery will take. Always tell your anaesthesiologist about past reactions or allergies. Learn more on our <a class="prose-link" href="../../anaesthesia-services/">anaesthesia solutions page</a> and <a class="prose-link" href="../../pain-management/">pain management page</a>.</p>
+<h2>How your doctor chooses the right option</h2>
+<p>Anaesthesiologists weigh several practical factors together before making a recommendation:</p>
+<ul>
+  <li><strong>Type and length of surgery:</strong> upper-body or complex long operations usually require general anaesthesia, while many lower-limb and pelvic operations suit spinal anaesthesia well.</li>
+  <li><strong>Heart and lung health:</strong> patients with certain chest or airway conditions may avoid a breathing tube with spinal or regional anaesthesia.</li>
+  <li><strong>Medicines you take:</strong> blood-thinning medicines must be checked carefully before any spinal injection or nerve block.</li>
+  <li><strong>Your comfort and preference:</strong> if feeling awake during surgery makes you anxious, light sedation can often accompany spinal anaesthesia — or general anaesthesia may be discussed.</li>
+</ul>
+<h2>Common worries explained plainly</h2>
+<p><strong>&ldquo;Will I feel pain during spinal anaesthesia?&rdquo;</strong> The lower body becomes numb before surgery starts. You might sense mild touch or movement, but not sharp pain — tell your anaesthesiologist straight away if anything feels uncomfortable.</p>
+<p><strong>&ldquo;What if spinal anaesthesia does not fit my case?&rdquo;</strong> Your doctor explains why and discusses safe alternatives, including general anaesthesia or an ultrasound-guided nerve block. Always share past reactions, allergies and medicines early.</p>
+<p>Learn more about perioperative planning on our <a class="prose-link" href="../../anaesthesia-services/">anaesthesia solutions page</a>, pain options on our <a class="prose-link" href="../../pain-management/">pain management page</a>, or common questions in our <a class="prose-link" href="../../questions/">FAQ hub</a>.</p>
 """,
             "sources": "World Federation of Societies of Anaesthesiologists (WFSA) &amp; ISA public education guidance " + tok("add exact citations & dates before launch"),
         },

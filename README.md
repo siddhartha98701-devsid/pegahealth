@@ -35,5 +35,13 @@ After editing `build_lib.py` or `build_pages.py`:
 python3 build_pages.py
 ```
 
+## Run Automated Verification Tests
+
+```bash
+python3 tests/verify_site.py
+```
+
+Checks all 27 pages for broken links/assets, single `<h1>`, SEO `<head>` tags, valid JSON-LD schema coverage, mandatory emergency/registration lines, brief copy fidelity, NMC 2026 prohibited promotional claims, AI image disclosures, and `robots.txt` / `sitemap.xml` / `llms.txt`.
+
 ## Pre-Launch Checklist
 Open `/pre-launch/` (marked `noindex`) for the consolidated list of doctor registration details, legal entity info, service confirmations, and form backend wiring needed before public launch.
