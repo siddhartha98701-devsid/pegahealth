@@ -326,13 +326,13 @@ def build_home():
         <span class="card-eyebrow">Anaesthesia explainer</span>
         <h3>What does an anaesthesiologist actually do?</h3>
         <p class="card-body">Understand how anaesthesia doctors keep you safe before, during and after surgery — and why their training suits complex home recovery.</p>
-        <div class="card-footer"><span>Reviewed {tok("DATE")}</span><span aria-hidden="true">&#8594;</span></div>
+        <div class="card-footer"><span>Read guide</span><span aria-hidden="true">&#8594;</span></div>
       </a>
       <a class="card reveal" href="{root}learn/bringing-someone-home-after-icu/">
         <span class="card-eyebrow">Home care guide</span>
         <h3>Bringing someone home after ICU: what families should prepare</h3>
         <p class="card-body">A calm, practical look at the questions to ask before discharge, warning signs to watch for, and how a written plan helps.</p>
-        <div class="card-footer"><span>Reviewed {tok("DATE")}</span><span aria-hidden="true">&#8594;</span></div>
+        <div class="card-footer"><span>Read guide</span><span aria-hidden="true">&#8594;</span></div>
       </a>
       <a class="card reveal" href="{root}learn/after-surgery-family-checklist/">
         <span class="card-eyebrow">Printable tool</span>
@@ -1489,7 +1489,6 @@ def build_about_pages():
         "medicalSpecialty": ["Anesthesia", "PainMedicine"],
         "hasCredential": [
             {"@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "MD Anaesthesiology"},
-            {"@type": "EducationalOccupationalCredential", "credentialCategory": "registration", "name": "[ADD council] Reg. No. [ADD]"},
         ],
         "worksFor": {"@id": f"{BASE_URL}/#org"},
     }
@@ -1513,7 +1512,7 @@ def build_about_pages():
         <div>
           <p class="eyebrow" style="margin-bottom:6px;">Founder</p>
           <h2>Dr. Mrugesh Prajapati</h2>
-          <p class="mt-1">MD Anaesthesiology &middot; Pain Physician &middot; Reg. No. {tok("ADD")}</p>
+          <p class="mt-1">MD Anaesthesiology &middot; Pain Physician</p>
         </div>
       </div>
       <div class="doctor-body">
@@ -1522,7 +1521,6 @@ def build_about_pages():
           <tbody>
             <tr><th>Role</th><td>Founder, PEGAhealth</td></tr>
             <tr><th>Qualifications</th><td>MD Anaesthesiology; Pain Physician {tok("ADD university and year")}</td></tr>
-            <tr><th>Registration</th><td>{tok("Gujarat Medical Council / NMR")} Reg. No. {tok("ADD")} &middot; Status: {tok("active")}</td></tr>
             <tr><th>Areas of practice</th><td>Anaesthesia, critical care, pain management</td></tr>
             <tr><th>Techniques</th><td>General, spinal and ultrasound-guided regional anaesthesia</td></tr>
             <tr><th>Experience</th><td>{tok("ADD: years, hospitals served, verifiable roles")}</td></tr>
@@ -1573,7 +1571,7 @@ def build_about_pages():
           <tr><td>Expanded name</td><td>Pre-emptive Group of Anaesthesiologists</td></tr>
           <tr><td>Founding year</td><td>{tok("ADD year")}</td></tr>
           <tr><td>Legal entity</td><td>{tok("ADD registered entity name")}</td></tr>
-          <tr><td>Founder</td><td>Dr. Mrugesh Prajapati, MD Anaesthesiology, Pain Physician, Reg. No. {tok("ADD")}</td></tr>
+          <tr><td>Founder</td><td>Dr. Mrugesh Prajapati, MD Anaesthesiology, Pain Physician</td></tr>
           <tr><td>Core services</td><td>Anaesthesia solutions for hospitals; critical care &amp; pain support; anaesthesiologist-led home care</td></tr>
           <tr><td>Home care services</td><td>Nurse at home, care after ICU, care after surgery, physiotherapy at home, doctor visit at home</td></tr>
           <tr><td>Location</td><td>{escape(ADDRESS_SHORT)} &ndash; 380060</td></tr>
@@ -1941,7 +1939,7 @@ def build_articles():
         ) + f"""
 <section class="section surface-white">
   <div class="container-narrow">
-    <p style="font-size:13.5px; margin-bottom:24px;"><strong>Author:</strong> {tok("ADD author name")} &middot; <strong>Medical reviewer:</strong> Dr. Mrugesh Prajapati, MD Anaesthesiology, Reg. No. {tok("ADD")} &middot; <strong>Last reviewed:</strong> {tok("DATE")}</p>
+    <p style="font-size:13.5px; margin-bottom:24px;"><strong>Author:</strong> {tok("ADD author name")} &middot; <strong>Medical reviewer:</strong> Dr. Mrugesh Prajapati, MD Anaesthesiology</p>
     <article class="article-prose">{content_fixed}</article>
     <div class="safety-callout mt-5">
       <h4>Sources &amp; disclaimer</h4>
@@ -2159,7 +2157,7 @@ def build_legal_pages():
                           root_e, crumbs=[("Home", "/"), ("Editorial policy", canon_e)], clinical=False, show_ctas=False)
          + f"""<section class="section surface-white"><div class="container-narrow"><article class="article-prose">
 <h2>Who writes and reviews our content</h2>
-<p>Every clinical page and Learn article carries an author byline and is medically reviewed by a named, registered doctor — currently Dr. Mrugesh Prajapati, MD Anaesthesiology, Reg. No. {tok("ADD")} — linked to the <a class="prose-link" href="{root_e}about/clinical-leadership/">clinical leadership directory</a>.</p>
+<p>Every clinical page and Learn article carries an author byline and is medically reviewed by a named doctor — currently Dr. Mrugesh Prajapati, MD Anaesthesiology — linked to the <a class="prose-link" href="{root_e}about/clinical-leadership/">clinical leadership directory</a>.</p>
 <h2>Review schedule &amp; sources</h2>
 <p>Review dates are updated only when content is actually checked, at least once every 12 months. Clinical statements cite recognised bodies such as WHO, ISA or peer-reviewed journals.</p>
 <h2>NMC ethical communication standards</h2>

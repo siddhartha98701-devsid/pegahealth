@@ -160,6 +160,10 @@ def main():
                     errors.append(f"{rel}: editorial image missing alt text")
         if "AI-generated illustrative visual" in raw:
             errors.append(f"{rel}: unexpected AI-generated label badge still present")
+        if rel != "pre-launch/index.html":
+            for removed_pat in (r"Reg\.\s*No\.", r"Last reviewed", r'"lastReviewed"'):
+                if re.search(removed_pat, raw, re.I):
+                    errors.append(f"{rel}: unexpected removed label matching {removed_pat}")
 
     # 8. Required schema types coverage
     missing_schemas = REQUIRED_SCHEMA_TYPES - seen_schema_types

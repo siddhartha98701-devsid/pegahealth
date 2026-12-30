@@ -22,8 +22,7 @@ def tok(label):
 
 REVIEW_LINE_HTML = (
     'Medically reviewed by <a href="{root}about/clinical-leadership/">'
-    'Dr. Mrugesh Prajapati, MD Anaesthesiology</a>, Reg. No. ' + tok("ADD") +
-    ' &middot; Last reviewed ' + tok("DATE")
+    'Dr. Mrugesh Prajapati, MD Anaesthesiology</a>'
 )
 
 # Single consistent line-icon family (stroke-width 1.6, round caps/joins, mildly rounded corners)
@@ -121,7 +120,6 @@ def medical_webpage_schema(name, canonical_path, about_name):
         "url": f"{BASE_URL}{canonical_path}",
         "about": {"@type": "MedicalTherapy", "name": about_name},
         "reviewedBy": {"@id": f"{BASE_URL}/about/clinical-leadership/#mrugesh-prajapati"},
-        "lastReviewed": "[YYYY-MM-DD]",
         "publisher": {"@id": f"{BASE_URL}/#org"},
     }
 
