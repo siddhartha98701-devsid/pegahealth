@@ -137,10 +137,64 @@
   }
 
   // 6. Scroll-Driven Parallax + Marquee + Reading Progress + Word Scrub (60fps rAF)
+  var heroBgImg = document.querySelector("[data-hero-parallax]");
   var parallaxImgs = Array.prototype.slice.call(document.querySelectorAll("[data-parallax]"));
   var marqueeTrack = document.querySelector("[data-marquee-track]");
   var heroPanel = document.querySelector(".hero-panel");
   var ticking = false;
+
+  // 5b. Branded Page-Transition Logo Loading Screen
+  var pageLoader = document.getElementById("page-loader");
+  var navTimer = null;
+  function hideLoader() {
+    if (navTimer) {
+      clearTimeout(navTimer);
+      navTimer = null;
+    }
+    if (pageLoader) pageLoader.classList.remove("is-active");
+  }
+  if (pageLoader && !prefersReduced) {
+    // Only show smooth exit curtain when arriving from an internal transition
+    var shouldGreet = false;
+    try {
+      shouldGreet = sessionStorage.getItem("pegahealth_nav_transition") === "1";
+      sessionStorage.removeItem("pegahealth_nav_transition");
+    } catch (e) {}
+    if (shouldGreet) {
+      pageLoader.classList.add("is-active");
+      setTimeout(hideLoader, 240);
+      setTimeout(hideLoader, 1400); // hard safety fallback
+    }
+    window.addEventListener("pageshow", function (ev) {
+      if (ev.persisted) hideLoader();
+    });
+    document.addEventListener("keydown", function (ev) {
+      if (ev.key === "Escape") hideLoader();
+    });
+    document.addEventListener("click", function (ev) {
+      if (ev.defaultPrevented || ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+      var link = ev.target.closest && ev.target.closest("a[href]");
+      if (!link) return;
+      var href = link.getAttribute("href") || "";
+      if (!href || href.charAt(0) === "#") return;
+      if (link.hasAttribute("download") || link.getAttribute("target") === "_blank") return;
+      if (/^(mailto:|tel:|javascript:)/i.test(href)) return;
+      var dest;
+      try {
+        dest = new URL(link.href, window.location.href);
+      } catch (e) { return; }
+      if (dest.origin !== window.location.origin) return;
+      // Same-page hash link — skip loader
+      if (dest.pathname === window.location.pathname && dest.search === window.location.search) return;
+
+      ev.preventDefault();
+      try { sessionStorage.setItem("pegahealth_nav_transition", "1"); } catch (e) {}
+      pageLoader.classList.add("is-active");
+      navTimer = setTimeout(function () {
+        window.location.href = dest.href;
+      }, 360);
+    });
+  }
 
   function updateScrollEffects() {
     ticking = false;
@@ -157,6 +211,13 @@
     }
 
     if (prefersReduced) return;
+
+    // Smooth full-bleed hero backdrop parallax scroll effect
+    if (heroBgImg && y < vh * 1.35) {
+      var hy = (y * 0.22).toFixed(1);
+      var hs = (1.06 + Math.min(0.08, y / (vh * 10))).toFixed(4);
+      heroBgImg.style.transform = "translate3d(0, " + hy + "px, 0) scale(" + hs + ")";
+    }
 
     // Subtle hero panel parallax float on desktop
     if (heroPanel && window.innerWidth >= 1000 && y < vh * 1.2) {

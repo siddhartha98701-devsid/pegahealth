@@ -151,9 +151,9 @@ def main():
                         snippet = main_text[max(0, hit.start() - 25):hit.end() + 25].replace("\n", " ").strip()
                         errors.append(f"{rel}: NMC check hit [{hit.group(0)}]: '{snippet}'")
 
-        # 7. Editorial image alt text + ensure AI label badge is absent
+        # 7. Editorial image alt text (skip purely decorative hero background) + ensure AI label badge is absent
         for img_tag in re.findall(r"<img\b[^>]*>", raw):
-            if "assets/images/" in img_tag:
+            if "assets/images/" in img_tag and "hero-bg-img" not in img_tag:
                 ai_img_checked += 1
                 alt_m = re.search(r'alt="([^"]+)"', img_tag)
                 if not alt_m or not alt_m.group(1).strip():

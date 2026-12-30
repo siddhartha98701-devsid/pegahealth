@@ -60,6 +60,10 @@ def build_home():
     root = ""
     home_body = f"""
 <section class="hero">
+  <div class="hero-bg" aria-hidden="true">
+    <img class="hero-bg-img" src="{root}assets/images/hero-backdrop.jpg" alt="" data-hero-parallax loading="eager" fetchpriority="high" decoding="async">
+  </div>
+  <div class="hero-bg-veil" aria-hidden="true"></div>
   <div class="container">
     <div class="hero-grid">
       <div class="hero-copy">
